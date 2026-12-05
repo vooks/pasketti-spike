@@ -106,8 +106,8 @@ To score new recordings, put wav, mp3 or m4a files in a folder and name each one
 
 ## Privacy
 
-The child recordings are shared with a parent's consent for this evaluation. Please don't reuse them for training or anything outside evaluating this model.
+Parent consent for the audio recordings is on file with Vooks. That consent covers only these audio tests with a prebuilt model. It does not extend to training on the child's voice. Please don't use the recordings for training, fine-tuning or anything outside these tests.
 
 ## License
 
-The code and recordings in this repo are under the [MIT License](LICENSE). The Pasketti model is not part of this repo. It has its own license, set by DrivenData on [Hugging Face](https://huggingface.co/drivendata/pasketti-phonetic).
+The code in this repo is under the [MIT License](LICENSE). The child recordings in `clips/` are not covered by that license; their use is limited as described under Privacy. The Pasketti model is not part of this repo. It has its own license, set by DrivenData on [Hugging Face](https://huggingface.co/drivendata/pasketti-phonetic).
